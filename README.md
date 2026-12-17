@@ -86,19 +86,17 @@ Backend: http://localhost:5000
 
 Add your application screenshots to the `screenshots/` folder.
 
-
 ### Dashboard
 ![Dashboard](screenshots/dashboard.png)
 
-### Community Board
-![Community Board](screenshots/communityboard.png)
-
-### List Creation
-![List Creation](screenshots/list-creation.png)
-
-### Lost and Found Listings
+### Lost and Found
 ![Lost and Found](screenshots/lost-found.png)
 
+### Add Item
+![Add Item](screenshots/add-item.png)
+
+### Application Interface
+![Application Interface](screenshots/your-fourth-image.png)
 
 
 
