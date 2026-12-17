@@ -86,21 +86,18 @@ Backend: http://localhost:5000
 
 Add your application screenshots to the `screenshots/` folder.
 
+
 ### Dashboard
-![CampusLoop Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
+### Community Board
+![Community Board](screenshots/communityboard.png)
 
-### communityboard
-![CampusLoop communityboard](screenshots/communityboard.png)
+### List Creation
+![List Creation](screenshots/list-creation.png)
 
-
-### list creation
-![CampusLoop list creation](screenshots/listcreation.png)
-
-
-### Lost-found Listings
-![Lost-found](screenshots/lost-found.png)
-
+### Lost and Found Listings
+![Lost and Found](screenshots/lost-found.png)
 
 
 
