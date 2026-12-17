@@ -89,8 +89,10 @@ Add your application screenshots to the `screenshots/` folder.
 ### Dashboard
 ![CampusLoop Dashboard](screenshots/dashboard.png)
 
-### Communtiyboard
-![CampusLoop communtiyboard](screenshots/communtiyboard.png)
+
+### communityboard
+![CampusLoop communityboard](screenshots/communityboard.png)
+
 
 ### list creation
 ![CampusLoop list creation](screenshots/listcreation.png)
