@@ -156,10 +156,22 @@ I independently reviewed the relevant source files, ran the application, and che
 
 CodeZero helped me understand the codebase, review implementation, and identify areas for improvement. I also gained a clearer understanding of the complete MERN application workflow.
 
+### Application Testing and Verification
+
+The CampusLoop application was tested locally from start to finish.
+
+- Verified that the application launches successfully.
+- Tested the main application workflows.
+- Checked frontend and backend communication.
+- Verified database operations.
+- Tested the implemented features to ensure they work as expected.
+
+**Testing Outcome:** The application was successfully tested end-to-end, and the implemented functionalities worked as expected.
+
 
 ## 👩‍💻 Developer
 
-**Pavani Patel**
+** ILI Pavani Patel**
 
 GitHub: https://github.com/pavani0529
 
