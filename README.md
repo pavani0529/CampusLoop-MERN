@@ -133,6 +133,30 @@ Document the tests you actually execute and their results.
 - Advanced search and filtering.
 - Admin dashboard.
 
+
+## AI-Assisted Development Using CodeZero.
+
+## AI-Assisted Development Using CodeZero
+
+I used the CodeZero VS Code extension during the development of CampusLoop to understand the project structure, review implementation, and support debugging.
+
+### Development Activities
+
+1. **Architecture Understanding:** Used CodeZero to examine the MERN architecture and understand how the frontend, backend, and database interact.
+2. **Frontend Review:** Reviewed React components and their responsibilities.
+3. **Backend Review:** Examined Express routes, API logic, and input validation.
+4. **Database Review:** Reviewed MongoDB schemas and data storage.
+5. **Testing and Debugging:** Reviewed important application workflows and checked suggested improvements.
+
+### Independent Verification
+
+I independently reviewed the relevant source files, ran the application, and checked the main workflows to verify the suggestions before including changes.
+
+### Outcome
+
+CodeZero helped me understand the codebase, review implementation, and identify areas for improvement. I also gained a clearer understanding of the complete MERN application workflow.
+
+
 ## 👩‍💻 Developer
 
 **Pavani Patel**
